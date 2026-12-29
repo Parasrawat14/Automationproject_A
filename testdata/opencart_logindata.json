@@ -1,0 +1,26 @@
+[
+  {
+    "testName": "configured valid credentials",
+    "email": "pavanol@xyz.com",
+    "password": "test@123",
+    "expected": "success"
+  },
+  {
+    "testName": "invalid credentials",
+    "email": "invalid.opencart@example.com",
+    "password": "InvalidPassword!123",
+    "expected": "failure"
+  },
+  {
+    "testName": "blank email",
+    "email": "",
+    "password": "test@123",
+    "expected": "failure"
+  },
+  {
+    "testName": "blank password",
+    "email": "pavanol@xyz.com",
+    "password": "",
+    "expected": "failure"
+  }
+]
