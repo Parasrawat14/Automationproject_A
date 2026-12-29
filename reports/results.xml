@@ -1,48 +1,6 @@
-<testsuites id="" name="" tests="11" failures="0" skipped="11" errors="0" time="0.36141599999999996">
-<testsuite name="web\opencart-store.spec.js" timestamp="2026-12-29T07:09:54.950Z" hostname="chromium" tests="11" failures="0" skipped="11" time="0" errors="0">
-<testcase name="OpenCart store @master @opencart › user registration succeeds @registration" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="OpenCart store @master @opencart › valid login succeeds @login @valid" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="OpenCart store @master @opencart › invalid login is rejected @login @invalid" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="OpenCart store @master @opencart › logout succeeds @logout" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="OpenCart store @master @opencart › product search returns matching product @search" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="OpenCart store @master @opencart › product can be added to cart with requested quantity @cart" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="OpenCart store @master @opencart › complete registration, login, search, and cart journey succeeds @e2e" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="configured valid credentials @master @opencart @data-driven" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="invalid credentials @master @opencart @data-driven" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="blank email @master @opencart @data-driven" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
-</testcase>
-<testcase name="blank password @master @opencart @data-driven" classname="web\opencart-store.spec.js">
-<skipped>
-</skipped>
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="8.152553999999999">
+<testsuite name="web\opencart-store.spec.js" timestamp="2026-12-29T10:00:32.568Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.815" errors="0">
+<testcase name="OpenCart store @master @opencart @all › valid login succeeds @login @valid @all" classname="web\opencart-store.spec.js" time="4.815">
 </testcase>
 </testsuite>
 </testsuites>

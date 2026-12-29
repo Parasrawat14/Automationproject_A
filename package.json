@@ -1,9 +1,13 @@
 {
+
   "name": "automationproject_a",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test",
+    "test:valid": "playwright test --grep @valid"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -24,4 +28,5 @@
     "mysql2": "^3.27.0",
     "xlsx": "^0.18.5"
   }
+  
 }

@@ -23,7 +23,7 @@ async function openLogin(homePage) {
 }
 
 // Groups end-to-end checks for the main OpenCart account and shopping flows.
-test.describe("OpenCart store @master @opencart", () => {
+test.describe("OpenCart store @master @opencart @all" , () => {
   // Registers a new customer and confirms that the account was created.
   test("user registration succeeds @registration", async ({ homePage, accountPage }) => {
     const customer = uniqueCustomer();
@@ -39,7 +39,7 @@ test.describe("OpenCart store @master @opencart", () => {
   });
 
   // Signs in with configured credentials and verifies that the account page opens.
-  test("valid login succeeds @login @valid", async ({ homePage, accountPage }) => {
+  test("valid login succeeds @login @valid @all", async ({ homePage, accountPage }) => {
     await openLogin(homePage);
     await expect(accountPage.loginTitle).toBeVisible();
     await accountPage.login(process.env.APP_EMAIL, process.env.APP_PASSWORD);
@@ -57,7 +57,7 @@ test.describe("OpenCart store @master @opencart", () => {
   });
 
   // Signs in, logs out, and confirms the user returns to the store.
-  test("logout succeeds @logout", async ({ homePage, accountPage }) => {
+  test("logout succeeds @logout @all", async ({ homePage, accountPage }) => {
     await openLogin(homePage);
     await accountPage.login(process.env.APP_EMAIL, process.env.APP_PASSWORD);
     await expect(accountPage.accountTitle).toBeVisible();
